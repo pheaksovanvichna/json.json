@@ -1,0 +1,72 @@
+[
+  {
+    "id": 1,
+    "name": "ROG Strix G16",
+    "description": "High performance gaming laptop with RGB lighting.",
+    "price": 1250,
+    "image": "https://dlcdnwebimgs.asus.com/gain/3D7A4F1D-8F2B-4A7B-B96C-7B1A5C9A4D3E"
+  },
+  {
+    "id": 2,
+    "name": "MacBook Pro M3",
+    "description": "The best laptop for creative professionals and coding.",
+    "price": 1999,
+    "image": "https://www.apple.com/v/macbook-pro/ak/images/overview/m3-chip/hero_m3__ea1id9b8u8ue_large.jpg"
+  },
+  {
+    "id": 3,
+    "name": "Dell XPS 15",
+    "description": "Powerful performance with a stunning 4K infinity display.",
+    "price": 1500,
+    "image": "https://i.dell.com/media/global-site-design/product-images/dell-laptops/xps/15-9530/pdp/laptops-xps-15-9530-pdp-hero-504x350.png"
+  },
+  {
+    "id": 4,
+    "name": "HP Victus 15",
+    "description": "Budget-friendly gaming laptop for everyday gamers.",
+    "price": 750,
+    "image": "https://www.hp.com/ca-en/shop/Html/Merch/Images/c08133501_1750x1285.jpg"
+  },
+  {
+    "id": 5,
+    "name": "Lenovo Legion Slim 5",
+    "description": "Perfect balance between productivity and gaming power.",
+    "price": 1100,
+    "image": "https://p1-ofp.static.pub//fes/cms/2024/02/26/v6t3m9q8z8n5n3p4q5r6s7t8u9v0w1.png"
+  },
+  {
+    "id": 6,
+    "name": "MSI Katana 15",
+    "description": "Sharp performance with the latest RTX 40-series graphics.",
+    "price": 999,
+    "image": "https://msi.com/product/laptop/Katana-15-B13VX/Image"
+  },
+  {
+    "id": 7,
+    "name": "Razer Blade 14",
+    "description": "Ultra-thin and powerful gaming machine in a compact size.",
+    "price": 2399,
+    "image": "https://assets2.razerzone.com/images/pn-192/razer-blade-14-2024-500x500.png"
+  },
+  {
+    "id": 8,
+    "name": "Acer Nitro V 15",
+    "description": "The ultimate entry-level gaming laptop for students.",
+    "price": 820,
+    "image": "https://static-ecapac.acer.com/media/catalog/product/n/i/nitro_v_15_anv15-51_main.png"
+  },
+  {
+    "id": 9,
+    "name": "ASUS TUF Gaming F15",
+    "description": "Military-grade durability with high-speed processing.",
+    "price": 890,
+    "image": "https://dlcdnwebimgs.asus.com/gain/9B9D8A7F-6C5E-4B3A-A2D1-3F9A4C5D6E7F"
+  },
+  {
+    "id": 10,
+    "name": "Microsoft Surface Laptop 5",
+    "description": "Elegant design and touchscreen for professional use.",
+    "price": 1300,
+    "image": "https://img-prod-cms-rt-microsoft-com.akamaized.net/cms/api/am/imageFileData/RE59fU1?ver=6653"
+  }
+]
